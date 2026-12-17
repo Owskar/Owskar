@@ -7,7 +7,7 @@
 <p>
   <img src="https://komarev.com/ghpvc/?username=Owskar&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
   <img src="https://img.shields.io/badge/Location-Pune%2C%20India-orange?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
-  <img src="https://img.shields.io/badge/Focus-Software%20Development-blueviolet?style=for-the-badge" alt="Focus" />
+  <a href="https://owskar.com" target="_blank"><img src="https://img.shields.io/badge/Portfolio-owskar.com-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 </div>
@@ -34,13 +34,13 @@ I'm a **Software Developer** based in **Pune, Maharashtra, India**, working at *
 <td>
 
 📫 **Reach me**
-<br/><a href="mailto:oskarganbawale@gmail.com">oskarganbawale@gmail.com</a>
+<br/><a href="mailto:owskarganbawale@gmail.com">owskarganbawale@gmail.com</a>
 
 </td>
 <td>
 
-🎯 **2026 goal**
-<br/>Ship VimMaster as open source
+🎯 **Now shipping**
+<br/><a href="https://github.com/Owskar/vim-master-extension">VimQuest</a> — live on the VS Code Marketplace
 
 </td>
 </tr>
@@ -48,17 +48,27 @@ I'm a **Software Developer** based in **Pune, Maharashtra, India**, working at *
 
 ---
 
+### 🚀 Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| **[VimQuest](https://github.com/Owskar/vim-master-extension)** | VS Code extension that teaches Vim through lessons, mini-games, XP and badges. Published on the VS Code Marketplace. | JavaScript · VS Code API |
+| **NIPUN Live Monitoring & Analytics** *(private repo)* | Real-time CDC pipeline streaming PostgreSQL changes into ClickHouse, with JWT-secured live dashboards. | PostgreSQL · Debezium · Kafka · ClickHouse · SvelteKit · Docker |
+| **[Voice-Controlled PC Assistant](https://github.com/Owskar/adaptive-voice-controlled-pc-assistant)** | Desktop assistant that opens apps, searches the web and sets reminders by voice. | Python · Streamlit |
+| **[Student Eligibility Prediction](https://github.com/Owskar/student-eligibility-prediction-using-machine-learning)** | ML system that filters and ranks students and analyses placement eligibility. | Python · Machine Learning |
+| **[Backend Toolkit](https://github.com/Owskar/backend-toolkit)** | Reusable backend utilities for Node.js services. | Node.js |
+
+---
+
 ### 🔗 Connect
 
 <p align="left">
 <a href="https://www.linkedin.com/in/owskar/" target="_blank"><img src="https://img.shields.io/badge/-owskar__ganbawale-0A66C2?style=for-the-badge&logo=Linkedin&logoColor=white" /></a>
-<a href="mailto:oskarganbawale@gmail.com"><img src="https://img.shields.io/badge/-oskarganbawale-c14438?style=for-the-badge&logo=Gmail&logoColor=white" /></a>
-<a href="https://github.com/owskar" target="_blank"><img src="https://img.shields.io/badge/-owskar-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="mailto:owskarganbawale@gmail.com"><img src="https://img.shields.io/badge/-owskarganbawale-c14438?style=for-the-badge&logo=Gmail&logoColor=white" /></a>
+<a href="https://owskar.com" target="_blank"><img src="https://img.shields.io/badge/-owskar.com-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://auth.geeksforgeeks.org/user/owskar/practice" target="_blank"><img src="https://img.shields.io/badge/-owskar-2F8D46?style=for-the-badge&logo=GeeksforGeeks&logoColor=white" /></a>
 <a href="https://leetcode.com/u/Owskar/" target="_blank"><img src="https://img.shields.io/badge/-owskar-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
 <a href="https://www.codingninjas.com/studio/profile/Owskar" target="_blank"><img src="https://img.shields.io/badge/-owskar-F86F03?style=for-the-badge&logo=codingninjas&logoColor=white" /></a>
-<a href="https://www.instagram.com/owskar_/" target="_blank"><img src="https://img.shields.io/badge/-@owskar_-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://www.facebook.com/oskar.ganbawale/" target="_blank"><img src="https://img.shields.io/badge/-owskar__ganbawale-1877F2?style=for-the-badge&logo=Facebook&logoColor=white" /></a>
 </p>
 
 ---
@@ -109,7 +119,7 @@ I'm a **Software Developer** based in **Pune, Maharashtra, India**, working at *
 | 🗄️ Database Design | PostgreSQL schema design, query optimization, Redis caching |
 | 🤖 Automation | Python-based automation scripts and voice-controlled tools |
 
-📩 Interested in working together? Drop a mail at **[oskarganbawale@gmail.com](mailto:oskarganbawale@gmail.com)**
+📩 Interested in working together? Drop a mail at **[owskarganbawale@gmail.com](mailto:owskarganbawale@gmail.com)**
 
 ---
 
@@ -143,16 +153,12 @@ I'm a **Software Developer** based in **Pune, Maharashtra, India**, working at *
 ### 📊 GitHub Stats
 
 <p align="center">
-  <!-- <img 
-    src="https://github-readme-stats-fast.vercel.app/api?username=Owskar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" 
-    height="165" 
-  /> -->
   <img 
-    src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Owskar&layout=compact&theme=tokyonight&hide_border=true" 
+    src="https://github-readme-stats-fast.vercel.app/api?username=Owskar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" 
     height="165" 
   />
   <img 
-    src="https://streak-stats.demolab.com?user=Owskar&theme=tokyonight&hide_border=true" 
+    src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Owskar&layout=compact&theme=tokyonight&hide_border=true" 
     height="165" 
   />
 </p>
@@ -162,10 +168,6 @@ I'm a **Software Developer** based in **Pune, Maharashtra, India**, working at *
 </p> -->
 
 ---
-
-<p align="center">
-  <i>"Code is like humor. When you have to explain it, it's bad." — Cory House</i>
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=100&section=footer" width="100%" />
