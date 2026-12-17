@@ -50,8 +50,18 @@ I'm a **Software Developer** based in **Pune, Maharashtra, India**, working at *
 
 ### 🚀 Featured Projects
 
-| Project | What it does | Stack |
-|---|---|---|
+| Project | What it does | Stack | Try it |
+|---|---|---|---|
+| **[VimQuest](https://github.com/Owskar/vim-master-extension)** | VS Code extension that teaches Vim with 18 lessons, 3 games, XP and streaks; 38 tests and CI | JavaScript · VS Code API | [Marketplace](https://marketplace.visualstudio.com/items?itemName=Owskar.vimquest) |
+| **Vadgaon News** *(private repo)* | Live Marathi news portal with a headless CMS, server-rendered pages and HTTPS | SvelteKit · Strapi · PostgreSQL · Docker · nginx | [Live site](https://vadgaonnews.projectsduniya.in) |
+| **Student Performance System** *(private repo)* | School platform with role-based access, ML risk detection and Gemini AI recommendations | Flask · PostgreSQL · React · scikit-learn | [Live demo](https://student-performance-xzvq.vercel.app/) |
+| **NIPUN Live Monitoring & Analytics** *(private repo)* | Real-time CDC pipeline streaming PostgreSQL changes into ClickHouse, with JWT-secured live dashboards | PostgreSQL · Debezium · Kafka · ClickHouse · SvelteKit | |
+| **[DSA Visualizer](https://github.com/Owskar/dsa-visualizer)** | Step-by-step algorithm animations beside real code for 474 problems | React · Vite | |
+| **[backend-toolkit](https://github.com/Owskar/backend-toolkit)** | Node.js backend utilities (JWT, hashing, validation, pagination, logging); 43 tests, CI on Node 18–22 | Node.js | [npm](https://www.npmjs.com/package/@owskar/backend-toolkit) |
+| **[Real Estate Management](https://github.com/Owskar/Real_Estate_Management_System)** | Property platform with admin, agent and client roles over a layered REST API | Java · Spring Boot · React · MySQL | |
+| **[Collaborative Code Editor](https://github.com/Owskar/collaborative_code_editor)** | Real-time multi-user editing with live cursors | React · Monaco · Yjs · Django · Redis | |
+
+---|---|---|
 | **[VimQuest](https://github.com/Owskar/vim-master-extension)** | VS Code extension that teaches Vim through lessons, mini-games, XP and badges. Published on the VS Code Marketplace. | JavaScript · VS Code API |
 | **NIPUN Live Monitoring & Analytics** *(private repo)* | Real-time CDC pipeline streaming PostgreSQL changes into ClickHouse, with JWT-secured live dashboards. | PostgreSQL · Debezium · Kafka · ClickHouse · SvelteKit · Docker |
 | **[Voice-Controlled PC Assistant](https://github.com/Owskar/adaptive-voice-controlled-pc-assistant)** | Desktop assistant that opens apps, searches the web and sets reminders by voice. | Python · Streamlit |
