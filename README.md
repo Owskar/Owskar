@@ -61,13 +61,6 @@ I'm a **Software Developer** based in **Pune, Maharashtra, India**, working at *
 | **[Real Estate Management](https://github.com/Owskar/Real_Estate_Management_System)** | Property platform with admin, agent and client roles over a layered REST API | Java · Spring Boot · React · MySQL | |
 | **[Collaborative Code Editor](https://github.com/Owskar/collaborative_code_editor)** | Real-time multi-user editing with live cursors | React · Monaco · Yjs · Django · Redis | |
 
----|---|---|
-| **[VimQuest](https://github.com/Owskar/vim-master-extension)** | VS Code extension that teaches Vim through lessons, mini-games, XP and badges. Published on the VS Code Marketplace. | JavaScript · VS Code API |
-| **NIPUN Live Monitoring & Analytics** *(private repo)* | Real-time CDC pipeline streaming PostgreSQL changes into ClickHouse, with JWT-secured live dashboards. | PostgreSQL · Debezium · Kafka · ClickHouse · SvelteKit · Docker |
-| **[Voice-Controlled PC Assistant](https://github.com/Owskar/adaptive-voice-controlled-pc-assistant)** | Desktop assistant that opens apps, searches the web and sets reminders by voice. | Python · Streamlit |
-| **[Student Eligibility Prediction](https://github.com/Owskar/student-eligibility-prediction-using-machine-learning)** | ML system that filters and ranks students and analyses placement eligibility. | Python · Machine Learning |
-| **[Backend Toolkit](https://github.com/Owskar/backend-toolkit)** | Reusable backend utilities for Node.js services. | Node.js |
-
 ---
 
 ### 🔗 Connect
