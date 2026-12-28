@@ -1,172 +1,56 @@
-<div align="center">
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=0E75B6&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Hi+there%2C+I'm+Owskar+%F0%9F%91%8B;Software+Developer+%7C+Node.js+%C2%B7+SvelteKit+%C2%B7+PostgreSQL;Turning+Complex+Systems+Into+Products+People+Use" alt="Typing Introduction" />
-</a>
+<!--
+  The images are drawn every day by .github/cards/build.mjs and published to the "output" branch,
+  each for light mode, dark mode and phones where needed. To change their wording, edit .github/cards/config.json.
+-->
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=Owskar&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Location-Pune%2C%20India-orange?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
-  <img src="https://img.shields.io/badge/Focus-Software%20Development-blueviolet?style=for-the-badge" alt="Focus" />
+  <a href="https://owskar.com"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Owskar/Owskar/output/banner-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Owskar/Owskar/output/banner-dark.svg"><img src="https://raw.githubusercontent.com/Owskar/Owskar/output/banner-light.svg" width="818" alt="Owskar Ganbawale, Software Engineer in Pune, India. Web apps, analytics dashboards and open source tools."></picture></a>
 </p>
 
-</div>
-
----
-
-### 👋 About Me
-
-I'm a **Software Developer** based in **Pune, Maharashtra, India**, working at **Chanakya Software Services Pvt. Ltd.**, where I design and ship the systems behind a platform that **250,000+ students rely on daily**. I like problems that sit at the intersection of scale and correctness — real-time data pipelines, access control that has to be right every time, and interfaces that don't get in the way. My core stack is **Node.js, SvelteKit, and PostgreSQL**.
-
-- 🏗️ Architecting the backbone of an analytics platform used by **250,000+ students** across Pune
-- 🔐 Designed and shipped **RBAC infrastructure** that governs access for **11,000+ users**
-- ⚙️ Comfortable end-to-end: schema design → API → real-time pipelines (Kafka, Debezium, ClickHouse) → UI
-- 🌱 Currently sharpening **React.js**
-- 📝 Off the clock, I write on Krishna Consciousness → [owskuuuu.blogspot.com](https://owskuuuu.blogspot.com/)
-- ⚡ Once rewrote a research paper at the raw DOCX XML level rather than let the formatting break
-
-<table>
-<tr>
-<td>
-
-💬 **Ask me about**
-<br/>SvelteKit, CDC pipelines, PostgreSQL, RBAC design
-
-</td>
-<td>
-
-📫 **Reach me**
-<br/><a href="mailto:oskarganbawale@gmail.com">oskarganbawale@gmail.com</a>
-
-</td>
-<td>
-
-🎯 **2026 goal**
-<br/>Ship VimMaster as open source
-
-</td>
-</tr>
-</table>
-
----
-
-### 🔗 Connect
-
-<p align="left">
-<a href="https://www.linkedin.com/in/owskar/" target="_blank"><img src="https://img.shields.io/badge/-owskar__ganbawale-0A66C2?style=for-the-badge&logo=Linkedin&logoColor=white" /></a>
-<a href="mailto:oskarganbawale@gmail.com"><img src="https://img.shields.io/badge/-oskarganbawale-c14438?style=for-the-badge&logo=Gmail&logoColor=white" /></a>
-<a href="https://github.com/owskar" target="_blank"><img src="https://img.shields.io/badge/-owskar-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://auth.geeksforgeeks.org/user/owskar/practice" target="_blank"><img src="https://img.shields.io/badge/-owskar-2F8D46?style=for-the-badge&logo=GeeksforGeeks&logoColor=white" /></a>
-<a href="https://leetcode.com/u/Owskar/" target="_blank"><img src="https://img.shields.io/badge/-owskar-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-<a href="https://www.codingninjas.com/studio/profile/Owskar" target="_blank"><img src="https://img.shields.io/badge/-owskar-F86F03?style=for-the-badge&logo=codingninjas&logoColor=white" /></a>
-<a href="https://www.instagram.com/owskar_43/" target="_blank"><img src="https://img.shields.io/badge/-@owskar__043-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://www.facebook.com/oskar.ganbawale/" target="_blank"><img src="https://img.shields.io/badge/-owskar__ganbawale-1877F2?style=for-the-badge&logo=Facebook&logoColor=white" /></a>
+<p>
+  <a href="https://owskar.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Owskar/Owskar/output/link-site-dark.svg"><img src="https://raw.githubusercontent.com/Owskar/Owskar/output/link-site-light.svg" alt="owskar.com"></picture></a>
+  <a href="https://www.linkedin.com/in/owskar/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Owskar/Owskar/output/link-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Owskar/Owskar/output/link-linkedin-light.svg" alt="LinkedIn"></picture></a>
+  <a href="https://leetcode.com/u/Owskar/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Owskar/Owskar/output/link-leetcode-dark.svg"><img src="https://raw.githubusercontent.com/Owskar/Owskar/output/link-leetcode-light.svg" alt="LeetCode"></picture></a>
+  <a href="https://www.geeksforgeeks.org/profile/owskar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Owskar/Owskar/output/link-gfg-dark.svg"><img src="https://raw.githubusercontent.com/Owskar/Owskar/output/link-gfg-light.svg" alt="GeeksforGeeks"></picture></a>
+  <a href="mailto:owskarganbawale@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Owskar/Owskar/output/link-email-dark.svg"><img src="https://raw.githubusercontent.com/Owskar/Owskar/output/link-email-light.svg" alt="Email"></picture></a>
 </p>
 
----
+Hi 👋 By day I build an education analytics platform at **Chanakya Software Services**, used by 250,000+ students. After hours I make open source: [Radheya](https://github.com/Owskar/Radheya), an assistant that runs my PC by voice, along with an extension that teaches Vim and tools for developers and job seekers.
 
-### 🛠️ Tech Stack
+### Open source
 
-<p align="left">
-
-**Languages**
-<br/>
-<img src="https://skillicons.dev/icons?i=js,py,java,html,css,c,cpp" />
-
-**Frontend**
-<br/>
-<img src="https://skillicons.dev/icons?i=svelte,tailwind,bootstrap,react" />
-
-**Backend & Database**
-<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,postgres,sqlite,redis" />
-
-**Tools & Platforms**
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode" />
-<img src="https://img.shields.io/badge/-CapacitorJS-119EFF?style=flat-square&logo=capacitor&logoColor=white" />
-<img src="https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-<img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/-Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" />
-<img src="https://img.shields.io/badge/-ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black" />
-
+<p>
+  <a href="https://github.com/Owskar/Radheya"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Owskar/Owskar/output/featured-dark.svg"><img src="https://raw.githubusercontent.com/Owskar/Owskar/output/featured-light.svg" alt="Radheya, a voice-controlled AI assistant. Control your PC by voice or text, using the AI model you choose. 70+ actions, 11 model providers, memory stored on your own PC. Python, MIT license."></picture></a>
+  <a href="https://github.com/Owskar/Radheya"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Owskar/Owskar/output/illustration-dark.svg"><img src="https://raw.githubusercontent.com/Owskar/Owskar/output/illustration-light.svg" alt="Illustration: a laptop listening to a voice, with email, files, reminders and a calendar around it"></picture></a>
+  <a href="https://github.com/Owskar/vim-master-extension"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Owskar/Owskar/output/project-vimquest-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Owskar/Owskar/output/project-vimquest-dark.svg"><img src="https://raw.githubusercontent.com/Owskar/Owskar/output/project-vimquest-light.svg" alt="VimQuest, a VS Code extension. Learn Vim inside your editor with 18 lessons, 3 games, XP and daily streaks."></picture></a>
+  <a href="https://github.com/Owskar/backend-toolkit"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Owskar/Owskar/output/project-backend-toolkit-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Owskar/Owskar/output/project-backend-toolkit-dark.svg"><img src="https://raw.githubusercontent.com/Owskar/Owskar/output/project-backend-toolkit-light.svg" alt="backend-toolkit, an npm package. JWT, password hashing, validation, pagination and logging for Node.js."></picture></a>
+  <a href="https://github.com/Owskar/job-search-engine"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Owskar/Owskar/output/project-job-search-engine-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Owskar/Owskar/output/project-job-search-engine-dark.svg"><img src="https://raw.githubusercontent.com/Owskar/Owskar/output/project-job-search-engine-light.svg" alt="Job Search Engine, a Claude plugin. Finds matching jobs, writes tailored applications and tracks every reply."></picture></a>
 </p>
 
----
+[Radheya discussions](https://github.com/Owskar/Radheya/discussions) · [Install VimQuest](https://marketplace.visualstudio.com/items?itemName=Owskar.vimquest) · [backend-toolkit on npm](https://www.npmjs.com/package/@owskar/backend-toolkit)
 
-### 🌍 Open Source
+### On GitHub
 
-> Actively looking to contribute to **SvelteKit**, **Node.js**, and developer-tooling ecosystems — bug fixes, docs, and features. Open to **EdTech**, **analytics**, and **offline-first** projects. Maintainers, feel free to reach out!
-
----
-
-### 💼 Freelance & Collaborative Work
-
-| Service | Details |
-|---|---|
-| 🌐 Web Apps | Full-stack apps with SvelteKit / Node.js / PostgreSQL |
-| 📊 Dashboards | Analytics dashboards with drill-down views and role-based access |
-| 📱 Mobile Apps | Cross-platform mobile apps using CapacitorJS |
-| 🔐 Auth Systems | RBAC authentication & authorization for multi-role platforms |
-| 🗄️ Database Design | PostgreSQL schema design, query optimization, Redis caching |
-| 🤖 Automation | Python-based automation scripts and voice-controlled tools |
-
-📩 Interested in working together? Drop a mail at **[oskarganbawale@gmail.com](mailto:oskarganbawale@gmail.com)**
-
----
-
-### 🏆 Achievements & Certifications
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-**Achievements**
-- 🥇 1st Rank — Reflex event, inter-college Project Competition
-- 🎖️ Faculty appreciation letter for teaching Mathematics-III to peers
-- 🎁 GeeksforGeeks goodies for consistently solving daily POTD challenges
-- 🌐 Top 500 nationwide — National Engineering Olympiad (NEO Global)
-- 💰 College Event Treasurer — managed finances & logistics for multiple events
-
-</td>
-<td valign="top" width="50%">
-
-**Certifications**
-- 🤖 Career Essentials in Generative AI — Microsoft & LinkedIn
-- 🛡️ Generic Online Training in Cyber Security — MeitY, Government of India
-- 🌐 Web Development Masterclass — Udemy
-
-</td>
-</tr>
-</table>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Owskar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Owskar&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+<p>
+  <a href="https://github.com/Owskar?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Owskar/Owskar/output/languages-dark.svg"><img src="https://raw.githubusercontent.com/Owskar/Owskar/output/languages-light.svg" alt="The languages I use most in my public repositories"></picture></a>
+  <a href="https://github.com/Owskar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Owskar/Owskar/output/contributions-dark.svg"><img src="https://raw.githubusercontent.com/Owskar/Owskar/output/contributions-light.svg" alt="My GitHub contributions over the last 12 months, by month"></picture></a>
+  <a href="https://github.com/search?q=author%3AOwskar+is%3Apr+is%3Apublic&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Owskar/Owskar/output/pull-requests-dark.svg"><img src="https://raw.githubusercontent.com/Owskar/Owskar/output/pull-requests-light.svg" alt="My pull requests, with the latest ones to other projects"></picture></a>
+  <a href="https://github.com/Owskar/Radheya/labels/good%20first%20issue"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Owskar/Owskar/output/first-issues-dark.svg"><img src="https://raw.githubusercontent.com/Owskar/Owskar/output/first-issues-light.svg" alt="Good first issues open in Radheya"></picture></a>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Owskar&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+### What I build with
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,python,java,php,cpp,svelte,react,tailwind,nodejs,express,fastapi,flask&perline=12"><img src="https://skillicons.dev/icons?i=js,python,java,php,cpp,svelte,react,tailwind,nodejs,express,fastapi,flask&perline=12&theme=light" alt="JavaScript, Python, Java, PHP, C++, Svelte, React, Tailwind CSS, Node.js, Express, FastAPI, Flask"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,kafka,docker,nginx,linux,git,vscode,tensorflow&perline=12"><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,kafka,docker,nginx,linux,git,vscode,tensorflow&perline=12&theme=light" alt="PostgreSQL, MySQL, MongoDB, Redis, SQLite, Kafka, Docker, nginx, Linux, Git, VS Code, TensorFlow"></picture>
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Owskar&theme=tokyonight&no-frame=true&row=1&margin-w=15" alt="Trophies" />
-</p>
+### Also built
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Owskar/Owskar/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" width="100%" />
-</p>
+- **[Owskar Candles](https://candles.owskar.com)**, the website for my family's candle business
+- **[Student Performance System](https://student-performance-xzvq.vercel.app/)**, which helps teachers spot students who need support early
+- **NIPUN Live Monitoring**, live dashboards for school data
 
----
+### Say hi
 
-<p align="center">
-  <i>"Code is like humor. When you have to explain it, it's bad." — Cory House</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=100&section=footer" width="100%" />
-</p>
+Got an idea for Radheya, or something that needs to ship? Write to me at **[owskarganbawale@gmail.com](mailto:owskarganbawale@gmail.com)**. I usually reply within a couple of days, and I take on freelance builds too.

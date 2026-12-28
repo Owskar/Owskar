@@ -1,4 +1,4 @@
-name: Generate Snake Animation
+name: Update profile cards
 
 on:
   schedule:
@@ -12,11 +12,21 @@ jobs:
   generate:
     permissions:
       contents: write
+      issues: read
+      pull-requests: read
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v7
+
+      - name: Draw the profile cards
+        run: node .github/cards/build.mjs dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Generate snake animation SVGs
         uses: Platane/snk@v3
         id: snake-gif
+        continue-on-error: true   # the cards don't depend on it
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
