@@ -41,8 +41,38 @@ Hi 👋 By day I build an education analytics platform at **Chanakya Software Se
 ### What I build with
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,python,java,php,cpp,svelte,react,tailwind,nodejs,express,fastapi,flask&perline=12"><img src="https://skillicons.dev/icons?i=js,python,java,php,cpp,svelte,react,tailwind,nodejs,express,fastapi,flask&perline=12&theme=light" alt="JavaScript, Python, Java, PHP, C++, Svelte, React, Tailwind CSS, Node.js, Express, FastAPI, Flask"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,kafka,docker,nginx,linux,git,vscode,tensorflow&perline=12"><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,kafka,docker,nginx,linux,git,vscode,tensorflow&perline=12&theme=light" alt="PostgreSQL, MySQL, MongoDB, Redis, SQLite, Kafka, Docker, nginx, Linux, Git, VS Code, TensorFlow"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=js" height="47" alt="JavaScript" title="JavaScript"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python"><img src="https://skillicons.dev/icons?i=python&theme=light" height="47" alt="Python" title="Python"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java"><img src="https://skillicons.dev/icons?i=java&theme=light" height="47" alt="Java" title="Java"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php"><img src="https://skillicons.dev/icons?i=php&theme=light" height="47" alt="PHP" title="PHP"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=c" height="47" alt="C" title="C"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=cpp" height="47" alt="C++" title="C++"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=html" height="47" alt="HTML" title="HTML"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=css" height="47" alt="CSS" title="CSS"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=svelte" height="47" alt="Svelte" title="Svelte"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react"><img src="https://skillicons.dev/icons?i=react&theme=light" height="47" alt="React" title="React"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tailwind"><img src="https://skillicons.dev/icons?i=tailwind&theme=light" height="47" alt="Tailwind CSS" title="Tailwind CSS"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=bootstrap" height="47" alt="Bootstrap" title="Bootstrap"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs"><img src="https://skillicons.dev/icons?i=nodejs&theme=light" height="47" alt="Node.js" title="Node.js"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=express"><img src="https://skillicons.dev/icons?i=express&theme=light" height="47" alt="Express" title="Express"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=fastapi" height="47" alt="FastAPI" title="FastAPI"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flask"><img src="https://skillicons.dev/icons?i=flask&theme=light" height="47" alt="Flask" title="Flask"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres"><img src="https://skillicons.dev/icons?i=postgres&theme=light" height="47" alt="PostgreSQL" title="PostgreSQL"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql"><img src="https://skillicons.dev/icons?i=mysql&theme=light" height="47" alt="MySQL" title="MySQL"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=mongodb" height="47" alt="MongoDB" title="MongoDB"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=redis"><img src="https://skillicons.dev/icons?i=redis&theme=light" height="47" alt="Redis" title="Redis"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=sqlite" height="47" alt="SQLite" title="SQLite"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/clickhouse-dark.svg"><img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/clickhouse-light.svg" height="47" alt="ClickHouse" title="ClickHouse"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=kafka" height="47" alt="Kafka" title="Kafka"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tensorflow"><img src="https://skillicons.dev/icons?i=tensorflow&theme=light" height="47" alt="TensorFlow" title="TensorFlow"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=docker" height="47" alt="Docker" title="Docker"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=nginx" height="47" alt="nginx" title="nginx"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux"><img src="https://skillicons.dev/icons?i=linux&theme=light" height="47" alt="Linux" title="Linux"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=git" height="47" alt="Git" title="Git"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=github"><img src="https://skillicons.dev/icons?i=github&theme=light" height="47" alt="GitHub" title="GitHub"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode"><img src="https://skillicons.dev/icons?i=vscode&theme=light" height="47" alt="VS Code" title="VS Code"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/streamlit-dark.svg"><img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/streamlit-light.svg" height="47" alt="Streamlit" title="Streamlit"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/capacitor-dark.svg"><img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/capacitor-light.svg" height="47" alt="Capacitor" title="Capacitor"></picture>
 </p>
 
 ### Also built
